@@ -1,0 +1,4 @@
+id,date,amount,category,type,description,year
+1,2025-03-12,1200.0,food,expense,Snacks,2025
+2,2025-04-12,1200.0,Boost,expense,Salary,2025
+3,2025-04-16,1200.0,python,income,project,2025
